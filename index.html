@@ -91,8 +91,15 @@
   .row .num{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:2.2rem;color:var(--goud)}
   .row h3{font-size:1.35rem;margin-bottom:.3rem}
   .row p{font-size:.92rem;color:var(--inkt-zacht)}
-  .row .prijs{text-align:right;color:var(--roze-diep);letter-spacing:.14em;font-size:.85rem;white-space:nowrap}
-  .boek{display:inline-block;margin-top:.6rem;background:var(--roze-diep);color:#fff;padding:.45rem 1.3rem;border-radius:2px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .3s}
+  .row .incl{display:block;margin-top:.35rem;font-size:.82rem;color:var(--roze-diep);letter-spacing:.04em;font-weight:400}
+  .row .prijs{text-align:right;color:var(--roze-diep);letter-spacing:.14em;font-size:.85rem;white-space:nowrap;line-height:1.9}
+  .row .prijs small{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--inkt-zacht)}
+  .extras{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--blush)}
+  .extras .extras-titel{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--goud);font-weight:500;margin-bottom:.35rem}
+  .extras ul{list-style:none;display:grid;gap:.2rem}
+  .extras li{display:flex;justify-content:space-between;gap:1.2rem;font-size:.88rem;color:var(--inkt-zacht)}
+  .extras li span:last-child{color:var(--roze-diep);letter-spacing:.08em;white-space:nowrap}
+  .boek{display:inline-block;margin-top:.6rem;background:var(--roze-diep);color:#fff;padding:.45rem 1.3rem;border-radius:2px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .3s;line-height:1.75}
   .boek:hover{background:var(--mauve)}
   .addon .boek{background:var(--parel);color:var(--eucalyptus-diep)}
   .addon .boek:hover{background:var(--mist)}
@@ -153,6 +160,7 @@
     .b-grid{grid-template-columns:1fr 1fr}
     .row{grid-template-columns:1fr;text-align:center}
     .row .prijs{text-align:center}
+    .extras li{justify-content:center}
     nav ul{display:none}
   }
   @media(max-width:540px){.b-grid{grid-template-columns:1fr}}
@@ -213,6 +221,14 @@
       <div>
         <h3>Headspa</h3>
         <p>Onze specialiteit. Een zachte reiniging van de hoofdhuid, een heerlijke hoofdmassage en een voedend masker voor zacht en glanzend haar.</p>
+        <span class="incl">Inclusief hoofd- en schoudermassage</span>
+        <div class="extras">
+          <div class="extras-titel">Extra toe te voegen</div>
+          <ul>
+            <li><span>Hairplay · 20 min</span><span>+ €20</span></li>
+            <li><span>Mini facial</span><span>+ €15</span></li>
+          </ul>
+        </div>
       </div>
       <div class="prijs">60 min · €75<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=991637b5-5a71-4a85-a1ff-a21e07cde7fc&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
@@ -227,45 +243,37 @@
     <div class="row">
       <div class="num">03</div>
       <div>
-        <h3>Japanese Face Massage</h3>
-        <p>Een liftende gezichtsmassage volgens Japanse traditie die de doorbloeding stimuleert. Je huid ziet er meteen frisser en stralender uit.</p>
+        <h3>Voetreflexologie</h3>
+        <p>Via drukpunten op de voetzolen komt je hele lichaam tot rust. Een weldaad als je veel aan je hoofd hebt.</p>
       </div>
-      <div class="prijs">45 min · €60<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=85316072-29a4-4185-9c1f-527a6af0a516&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+      <div class="prijs">30 min · €45<br>60 min · €65<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=37f09d7f-ef58-4302-b9fc-be7d17fe1c9d&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
       <div class="num">04</div>
       <div>
-        <h3>Voetreflexologie</h3>
-        <p>Via drukpunten op de voetzolen komt je hele lichaam tot rust. Een weldaad als je veel aan je hoofd hebt.</p>
+        <h3>Ontspanningsmassage</h3>
+        <p>Een rustige massage van nek, schouders en rug. Ideaal als je last hebt van spanning of gewoon toe bent aan ontspanning.</p>
       </div>
-      <div class="prijs">45 min · €55<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=37f09d7f-ef58-4302-b9fc-be7d17fe1c9d&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+      <div class="prijs">60 min · €70<br>90 min · €100<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=0c9f18f0-a0c2-4ef5-b3ca-39cbdd7f5215&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
       <div class="num">05</div>
       <div>
-        <h3>Ontspanningsmassage</h3>
-        <p>Een rustige massage van nek, schouders en rug. Ideaal als je last hebt van spanning of gewoon toe bent aan ontspanning.</p>
+        <h3>Hairplay</h3>
+        <p>Zacht spelen met je haar, borstelen en strelen. Simpel, maar zo ontspannend. Ook als extra toe te voegen aan je headspa.</p>
       </div>
-      <div class="prijs">60 min · €70<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=0c9f18f0-a0c2-4ef5-b3ca-39cbdd7f5215&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+      <div class="prijs">20 min · €20<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=ce872409-2003-4ff8-86e2-484bb2067555&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
       <div class="num">06</div>
       <div>
-        <h3>Hairplay</h3>
-        <p>Zacht spelen met je haar, borstelen en strelen. Simpel, maar zo ontspannend. Voor velen het fijnste halfuur van de week.</p>
-      </div>
-      <div class="prijs">30 min · €40<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=ce872409-2003-4ff8-86e2-484bb2067555&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
-    </div>
-    <div class="row">
-      <div class="num">07</div>
-      <div>
         <h3>Botox for Hair</h3>
-        <p>Een intensieve behandeling die beschadigd haar herstelt en voedt. Het resultaat is voller, gladder en glanzender haar.</p>
+        <p>Een verzorgende behandeling die frizz vermindert en je haar diep voedt. Het resultaat is gladder, zachter en glanzender haar.</p>
       </div>
-      <div class="prijs">75 min · €85<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=a8a25d14-8fe6-4370-affa-bd2880923c87&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+      <div class="prijs"><small>75 min</small>Kort haar · €35<br>Middellang · €45<br>Lang haar · €55<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=a8a25d14-8fe6-4370-affa-bd2880923c87&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row queen">
-      <div class="num">08</div>
+      <div class="num">07</div>
       <div>
         <span class="queen-badge">Van kop tot teen · gratis brushing</span>
         <h3>Queen Treatment</h3>
