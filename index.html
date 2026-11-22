@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hair &amp; Glow Studio</title>
+<meta name="description" content="Hair &amp; Glow Studio: headspa, footspa, massages en haarverzorging in een luxe, huiselijke setting. Boek online jouw moment van rust.">
+<meta name="theme-color" content="#F6EFEA">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hair &amp; Glow Studio">
+<meta property="og:description" content="Headspa, footspa, massages en haarverzorging in een luxe, huiselijke setting. Boek online jouw moment van rust.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --parel:#F6EFEA;      /* ivoor */
+    --blush:#EBD8D2;
+    --roze:#C9A3A0;       /* oud-roze */
+    --roze-diep:#86595C;  /* diep oud-roze: knoppen, labels */
+    --mauve:#4A2F31;      /* pruim: hover, accenten */
+    --inkt:#3A2A2B;
+    --inkt-zacht:#6B5557;
+    --goud:#B08D57;
+    --goud-licht:#D2B57A;
+    --eucalyptus:#7E907C;
+    --eucalyptus-licht:#A9B8A4;
+    --eucalyptus-diep:#3F4B40;
+    --mist:#E4E7DF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Jost',sans-serif;background:var(--parel);color:var(--inkt);line-height:1.75;font-weight:300}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:.01em}
+  .label{letter-spacing:.4em;text-transform:uppercase;font-size:.68rem;color:var(--roze-diep);font-weight:500}
+
+  /* NAV */
+  nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 6vw;position:sticky;top:0;background:rgba(246,239,234,.93);backdrop-filter:blur(8px);z-index:10}
+  nav .brand{display:flex;align-items:center;gap:.75rem}
+  nav .brand .wm{font-size:1.25rem}
+  nav .brand-txt{display:flex;flex-direction:column;gap:.35rem}
+  nav .brand .wm-sub{font-size:.5rem}
+  nav .brand .wm-sub::before,nav .brand .wm-sub::after{width:12px}
+  nav ul{display:flex;gap:2.4rem;list-style:none}
+  nav a{text-decoration:none;color:var(--inkt);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+  nav a:hover{color:var(--roze-diep)}
+  .btn{display:inline-block;background:var(--roze-diep);color:#fff;padding:.9rem 2.4rem;border-radius:2px;text-decoration:none;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;transition:all .3s}
+  .btn:hover{background:var(--mauve)}
+  .btn.ghost{background:transparent;color:var(--mauve);border:1px solid var(--goud)}
+  .btn.ghost:hover{background:var(--blush);color:var(--mauve)}
+
+  /* WOORDMERK */
+  .wm{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:.16em;color:var(--mauve);display:flex;align-items:baseline;gap:.4em;line-height:1}
+  .wm i{font-weight:400;letter-spacing:0;color:var(--goud);font-size:.88em}
+  .wm-sub{font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.6em;padding-left:.6em;color:var(--mauve);display:flex;align-items:center;gap:.9rem}
+  .wm-sub::before,.wm-sub::after{content:"";width:22px;height:1px;background:var(--goud)}
+  .lockup{display:flex;flex-direction:column;align-items:center}
+  .lockup .wm{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-top:1.4rem}
+  .lockup .wm-sub{margin-top:.9rem}
+
+  /* HERO */
+  .hero{text-align:center;padding:6rem 6vw 5rem;position:relative;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0}
+  .hero::before{width:420px;height:420px;background:var(--blush);top:-120px;left:-120px}
+  .hero::after{width:380px;height:380px;background:var(--mist);bottom:-140px;right:-100px}
+  .hero>*{position:relative;z-index:1}
+  .hero .logo-large{margin-bottom:2rem}
+  .hero h1{font-size:clamp(2.7rem,5.6vw,4.7rem);line-height:1.18;max-width:44rem;margin:1.4rem auto 1.6rem}
+  .hero h1 em{font-style:italic;color:var(--roze-diep)}
+  .hero p{max-width:36rem;margin:0 auto 2.6rem;color:var(--inkt-zacht);font-size:1.05rem}
+
+  section{padding:5.5rem 6vw}
+  .center{text-align:center}
+  .center h2{font-size:clamp(1.8rem,3.2vw,2.7rem);margin:.9rem 0 1.2rem}
+
+  /* INTRO */
+  .intro{background:#fff}
+  .intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center;max-width:70rem;margin:0 auto}
+  .intro p{color:var(--inkt-zacht);margin-bottom:1.2rem;font-size:1.02rem}
+  .intro .sig{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;color:var(--roze-diep);margin-top:1.6rem}
+  .intro .visual{background:var(--blush);border:1px solid var(--goud);border-bottom:none;border-radius:240px 240px 0 0;min-height:440px;display:flex;align-items:center;justify-content:center}
+
+  /* RITUELEN */
+  .rituelen{background:var(--blush)}
+  .rows{max-width:56rem;margin:3rem auto 0}
+  .row{display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:center;background:#fff;border-radius:4px;padding:1.8rem 2.2rem;margin-bottom:1.2rem;transition:transform .3s,box-shadow .3s}
+  .row:hover{transform:translateX(6px);box-shadow:0 18px 40px rgba(63,75,64,.12)}
+  .row .num{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:2.2rem;color:var(--goud)}
+  .row h3{font-size:1.35rem;margin-bottom:.3rem}
+  .row p{font-size:.92rem;color:var(--inkt-zacht)}
+  .row .prijs{text-align:right;color:var(--roze-diep);letter-spacing:.14em;font-size:.85rem;white-space:nowrap}
+  .boek{display:inline-block;margin-top:.6rem;background:var(--roze-diep);color:#fff;padding:.45rem 1.3rem;border-radius:2px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .3s}
+  .boek:hover{background:var(--mauve)}
+  .addon .boek{background:var(--parel);color:var(--eucalyptus-diep)}
+  .addon .boek:hover{background:var(--mist)}
+  .row.queen{background:#fff;border:1px solid var(--goud)}
+  .row.queen .num{color:var(--goud)}
+  .queen-badge{display:inline-block;background:var(--eucalyptus-diep);color:var(--parel);border-radius:2px;padding:.3rem 1.1rem;letter-spacing:.18em;text-transform:uppercase;font-size:.62rem;margin-bottom:.6rem}
+  .addon{background:var(--eucalyptus-diep);color:var(--parel);border-radius:4px;padding:2.2rem 2.4rem;margin-top:2rem;text-align:center}
+  .addon-badge{display:inline-block;background:transparent;border:1px solid var(--goud-licht);color:var(--goud-licht);border-radius:2px;padding:.4rem 1.3rem;letter-spacing:.22em;text-transform:uppercase;font-size:.68rem;margin-bottom:1rem}
+  .addon h3{font-size:1.4rem;margin-bottom:.4rem}
+  .addon p{font-size:.92rem;opacity:.92;max-width:34rem;margin:0 auto}
+  .addon .prijs{color:var(--goud-licht);letter-spacing:.14em;font-size:.85rem;margin-top:.8rem}
+
+  /* QUOTE */
+  .quote{text-align:center}
+  .quote p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(1.5rem,3vw,2.2rem);max-width:44rem;margin:0 auto;line-height:1.55;color:var(--mauve)}
+  .quote .hartjes{margin-top:1.8rem;display:flex;align-items:center;justify-content:center;gap:1.2rem}
+  .quote .hartjes i{display:block;width:48px;height:1px;background:var(--goud)}
+
+  /* BELOFTES */
+  .beloftes{background:#fff}
+  .b-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3rem}
+  .b-item{text-align:center;padding:2.4rem 1.4rem;border-radius:120px 120px 0 0;background:var(--parel);border:1px solid var(--blush)}
+  .b-item .dot{width:52px;height:52px;border-radius:50%;background:var(--mist);margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center}
+  .b-item h3{font-size:1.15rem;margin-bottom:.5rem}
+  .b-item p{font-size:.88rem;color:var(--inkt-zacht)}
+
+
+  /* CADEAUBON */
+  .cadeau{background:var(--parel)}
+  .cadeau .card{max-width:62rem;margin:0 auto;display:grid;grid-template-columns:2fr 3fr;border:1px solid var(--goud);background:#fff}
+  .cadeau .card-l{background:var(--eucalyptus-diep);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;padding:3rem 2rem}
+  .cadeau .arch{width:150px;height:196px;border:1px solid var(--goud-licht);border-bottom:none;border-radius:75px 75px 0 0;display:flex;align-items:center;justify-content:center;padding-top:20px}
+  .cadeau .card-l .wm{color:var(--goud-licht);font-size:1.3rem}
+  .cadeau .card-l .wm i{color:var(--goud-licht)}
+  .cadeau .card-r{padding:3rem 3.2rem}
+  .cadeau h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:.8rem 0 1rem;font-style:italic;color:var(--mauve)}
+  .cadeau p{color:var(--inkt-zacht);margin-bottom:1rem}
+  .cadeau ul{list-style:none;margin:1.2rem 0 2rem;display:grid;gap:.5rem}
+  .cadeau li{display:flex;gap:.8rem;align-items:baseline;font-size:.95rem}
+  .cadeau li::before{content:"";flex:none;width:18px;height:1px;background:var(--goud);transform:translateY(-4px)}
+  .cadeau .acties{display:flex;flex-wrap:wrap;gap:1rem}
+  @media(max-width:840px){.cadeau .card{grid-template-columns:1fr}.cadeau .card-r{padding:2.4rem 1.8rem}}
+
+  /* CTA */
+  .cta{text-align:center;background:var(--eucalyptus-diep);color:var(--parel);border-radius:4px;margin:0 6vw 5rem;padding:5rem 2rem}
+  .cta .label{color:var(--goud-licht)}
+  .cta h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:.8rem 0 1rem}
+  .cta p{opacity:.9;margin-bottom:2.2rem}
+  .cta .btn{background:var(--parel);color:var(--eucalyptus-diep)}
+  .cta .btn:hover{background:var(--goud-licht);color:var(--eucalyptus-diep)}
+
+  footer{padding:3rem 6vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;font-size:.83rem;letter-spacing:.08em;color:var(--inkt-zacht)}
+  footer .brand{display:flex;align-items:center;gap:.7rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;color:var(--inkt)}
+
+  @media(max-width:840px){
+    .intro .grid{grid-template-columns:1fr}
+    .intro .visual{min-height:320px}
+    .b-grid{grid-template-columns:1fr 1fr}
+    .row{grid-template-columns:1fr;text-align:center}
+    .row .prijs{text-align:center}
+    nav ul{display:none}
+  }
+  @media(max-width:540px){.b-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">
+    <!-- LOGO: lotus -->
+    <svg width="52" height="36" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud)" stroke-width="1.72" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Hair & Glow Studio"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg>
+    <div class="brand-txt"><span class="wm">HAIR <i>&amp;</i> GLOW</span><span class="wm-sub">STUDIO</span></div>
+  </div>
+  <ul>
+    <li><a href="#rituelen">Rituelen</a></li>
+    <li><a href="#over">Over ons</a></li>
+    <li><a href="#cadeaubon">Cadeaubon</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn ghost" href="https://hairandglowstudio6nd0.setmore.com" target="_blank" rel="noopener">Boek nu</a>
+</nav>
+
+<header class="hero">
+  <div class="logo-large lockup">
+    <svg width="170" height="119" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud)" stroke-width="1.03" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Hair & Glow Studio"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg>
+    <span class="wm">HAIR <i>&amp;</i> GLOW</span>
+    <span class="wm-sub">STUDIO</span>
+  </div>
+  <span class="label">Headspa · Haircare · Selfcare</span>
+  <h1>Kom tot rust,<br>vertrek met een <em>glow</em></h1>
+  <p>Even helemaal niets moeten. Bij Hair &amp; Glow Studio kom je tot rust met een heerlijke headspa die je haar verzorgt en je hoofd leegmaakt. Je vertrekt ontspannen en met een gezonde glow.</p>
+  <a class="btn" href="https://hairandglowstudio6nd0.setmore.com" target="_blank" rel="noopener">Reserveer jouw moment</a>
+</header>
+
+<section class="intro" id="over">
+  <div class="grid">
+    <div class="visual">
+      <svg width="260" height="182" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud)" stroke-width="0.92" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg>
+    </div>
+    <div>
+      <span class="label">Welkom</span>
+      <h2 style="font-size:clamp(1.8rem,3vw,2.6rem);margin:.9rem 0 1.4rem">Luxe verwennerij met een thuisgevoel</h2>
+      <p>Bij Hair &amp; Glow Studio hoef je even niets. Je wordt ontvangen met een warme glimlach en een kopje thee, en vanaf dat moment draait alles om jou. Onze studio voelt als thuis, maar dan met de luxe van een spa.</p>
+      <p>Tijdens de behandeling nemen we alle tijd voor je. We verzorgen je hoofdhuid en je haar en masseren de spanning van de dag weg. Je gaat naar huis met glanzend haar, ontspannen schouders en een goed gevoel over jezelf.</p>
+      <p class="sig">Relax, recharge and glow inside out.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rituelen" id="rituelen">
+  <div class="center">
+    <span class="label">Onze rituelen</span>
+    <h2>Waar mogen we jou mee verwennen?</h2>
+  </div>
+  <div class="rows">
+    <div class="row">
+      <div class="num">01</div>
+      <div>
+        <h3>Headspa</h3>
+        <p>Onze specialiteit. Een zachte reiniging van de hoofdhuid, een heerlijke hoofdmassage en een voedend masker voor zacht en glanzend haar.</p>
+      </div>
+      <div class="prijs">60 min · €75<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=991637b5-5a71-4a85-a1ff-a21e07cde7fc&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row">
+      <div class="num">02</div>
+      <div>
+        <h3>Footspa</h3>
+        <p>Een warm voetenbad, een zachte scrub en een verzorgende massage. Pure verwennerij voor vermoeide voeten.</p>
+      </div>
+      <div class="prijs">45 min · €55<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=d85c9f6f-ac83-4f5d-bca3-c2b24d0b0d1b&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row">
+      <div class="num">03</div>
+      <div>
+        <h3>Japanese Face Massage</h3>
+        <p>Een liftende gezichtsmassage volgens Japanse traditie die de doorbloeding stimuleert. Je huid ziet er meteen frisser en stralender uit.</p>
+      </div>
+      <div class="prijs">45 min · €60<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=85316072-29a4-4185-9c1f-527a6af0a516&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row">
+      <div class="num">04</div>
+      <div>
+        <h3>Voetreflexologie</h3>
+        <p>Via drukpunten op de voetzolen komt je hele lichaam tot rust. Een weldaad als je veel aan je hoofd hebt.</p>
+      </div>
+      <div class="prijs">45 min · €55<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=37f09d7f-ef58-4302-b9fc-be7d17fe1c9d&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row">
+      <div class="num">05</div>
+      <div>
+        <h3>Ontspanningsmassage</h3>
+        <p>Een rustige massage van nek, schouders en rug. Ideaal als je last hebt van spanning of gewoon toe bent aan ontspanning.</p>
+      </div>
+      <div class="prijs">60 min · €70<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=0c9f18f0-a0c2-4ef5-b3ca-39cbdd7f5215&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row">
+      <div class="num">06</div>
+      <div>
+        <h3>Hairplay</h3>
+        <p>Zacht spelen met je haar, borstelen en strelen. Simpel, maar zo ontspannend. Voor velen het fijnste halfuur van de week.</p>
+      </div>
+      <div class="prijs">30 min · €40<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=ce872409-2003-4ff8-86e2-484bb2067555&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row">
+      <div class="num">07</div>
+      <div>
+        <h3>Botox for Hair</h3>
+        <p>Een intensieve behandeling die beschadigd haar herstelt en voedt. Het resultaat is voller, gladder en glanzender haar.</p>
+      </div>
+      <div class="prijs">75 min · €85<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=a8a25d14-8fe6-4370-affa-bd2880923c87&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="row queen">
+      <div class="num">08</div>
+      <div>
+        <span class="queen-badge">Van kop tot teen · gratis brushing</span>
+        <h3>Queen Treatment</h3>
+        <p>Onze meest complete verwennerij. Je begint met een headspa en een nek en schoudermassage. Terwijl het masker inwerkt, krijg je een heerlijke voetmassage. We sluiten af met een gratis brushing, zodat je stralend de deur uitgaat.</p>
+      </div>
+      <div class="prijs">120 min · €135<br><a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=b0bea52f-85b9-4cfc-bf78-66c55ce50523&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+    </div>
+    <div class="addon">
+      <span class="addon-badge">Optioneel bij elke behandeling</span>
+      <h3>Brushing</h3>
+      <p>Wil je er ook meteen stralend uitzien? Laat je haar na de behandeling föhnen en in model brengen. Bij de Queen Treatment is de brushing gratis.</p>
+      <div class="prijs">+ 20 min · €15</div>
+      <a class="boek" href="https://hairandglowstudio6nd0.setmore.com/book?step=time-slot&products=b458dfbc-3286-4c8a-879f-3cb934911e55&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek brushing</a>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <span class="label">Onze filosofie</span>
+  <p style="margin-top:1.2rem">"Goed voor jezelf zorgen is geen luxe.<br>Bij ons mag je even alles loslaten."</p>
+  <div class="hartjes"><i></i><svg width="44" height="31" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud)" stroke-width="2.07" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg><i></i></div>
+</section>
+
+<section class="beloftes">
+  <div class="center">
+    <span class="label">Waarom kiezen voor ons</span>
+    <h2>Waarom klanten bij ons terugkomen</h2>
+  </div>
+  <div class="b-grid">
+    <div class="b-item">
+      <div class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5F6F5E" stroke-width="1.4" stroke-linecap="round"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10z"/></svg></div>
+      <h3>Alle aandacht</h3><p>Je bent bij ons de enige klant. Geen wachtende stoelen, geen drukte.</p>
+    </div>
+    <div class="b-item">
+      <div class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5F6F5E" stroke-width="1.4" stroke-linecap="round"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg></div>
+      <h3>Thuisgevoel</h3><p>Knus, warm en persoonlijk. Je voelt je meteen op je gemak.</p>
+    </div>
+    <div class="b-item">
+      <div class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5F6F5E" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
+      <h3>Glow inside out</h3><p>Glanzend haar en een uitgeruste blik. Het verschil zie je meteen.</p>
+    </div>
+    <div class="b-item">
+      <div class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5F6F5E" stroke-width="1.4" stroke-linecap="round"><path d="M12 3c-3 4-6 6.5-6 10a6 6 0 0 0 12 0c0-3.5-3-6-6-10z"/></svg></div>
+      <h3>Feminine touch</h3><p>Een plek gemaakt voor vrouwen, tot in de kleinste details.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cadeau" id="cadeaubon">
+  <div class="card">
+    <div class="card-l">
+      <div class="arch"><svg width="96" height="67" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud-licht)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg></div>
+      <span class="wm">HAIR <i>&amp;</i> GLOW</span>
+    </div>
+    <div class="card-r">
+      <span class="label">Cadeaubon</span>
+      <h2>Schenk een moment van rust</h2>
+      <p>Op zoek naar een cadeau dat echt deugd doet? Met een cadeaubon van Hair &amp; Glow Studio geef je iemand tijd voor zichzelf. Je kiest een behandeling of een bedrag naar keuze, en wij zorgen voor de rest.</p>
+      <ul>
+        <li>Voor elke behandeling of een vrij bedrag</li>
+        <li>Mooi gedrukt in een envelop, af te halen in de studio</li>
+        <li>Je ontvanger reserveert zelf wanneer het past</li>
+      </ul>
+      <div class="acties">
+        <a class="btn" href="mailto:hairandglowstudio1@gmail.com?subject=Cadeaubon%20bestellen">Bestel een cadeaubon</a>
+        <a class="btn ghost" href="tel:+32489860384">Bel ons</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <span class="label">Voor jou</span>
+  <h2>Gun jezelf dit moment</h2>
+  <p>Een cadeautje voor jezelf, gewoon omdat het kan. Boek je behandeling en we zien je snel in de studio.</p>
+  <a class="btn" href="https://hairandglowstudio6nd0.setmore.com" target="_blank" rel="noopener">Boek jouw behandeling</a>
+</section>
+
+<footer>
+  <div class="brand">
+    <svg width="40" height="28" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud)" stroke-width="2.07" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg>
+    Hair &amp; Glow Studio
+  </div>
+  <div>+32 489 86 03 84 · hairandglowstudio1@gmail.com · @hairandglowstudio</div>
+  <div>© 2026 Hair &amp; Glow Studio</div>
+</footer>
+
+</body>
+</html>
