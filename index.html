@@ -164,6 +164,25 @@
     nav ul{display:none}
   }
   @media(max-width:540px){.b-grid{grid-template-columns:1fr}}
+  /* CADEAUBON FORMULIER */
+  .bon-modal{position:fixed;inset:0;background:rgba(58,42,43,.45);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:50}
+  .bon-modal.open{display:flex}
+  .bon-box{background:var(--parel);border:1px solid var(--goud);border-radius:4px;max-width:34rem;width:100%;max-height:92vh;overflow:auto;padding:2.6rem 2.4rem;position:relative}
+  .bon-box h2{font-size:clamp(1.6rem,3vw,2.1rem);font-style:italic;color:var(--mauve);margin:.6rem 0 .4rem}
+  .bon-box .intro-txt{color:var(--inkt-zacht);font-size:.92rem;margin-bottom:1.4rem}
+  .bon-sluit{position:absolute;top:.9rem;right:1.1rem;background:none;border:0;font-size:1.6rem;line-height:1;color:var(--inkt-zacht);cursor:pointer}
+  .bon-form{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.2rem}
+  .bon-form .vol{grid-column:1/-1}
+  .bon-form label{display:block;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--roze-diep);font-weight:500;margin-bottom:.35rem}
+  .bon-form input,.bon-form select{width:100%;font:inherit;font-weight:300;font-size:.95rem;color:var(--inkt);background:#fff;border:1px solid var(--blush);border-radius:2px;padding:.7rem .8rem}
+  .bon-form input:focus,.bon-form select:focus{outline:none;border-color:var(--goud)}
+  .bon-form .hint{font-size:.8rem;color:var(--inkt-zacht);margin-top:-.3rem}
+  .bon-form .fout{color:#9B3B3B;font-size:.85rem;display:none}
+  .bon-form button{border:0;cursor:pointer;justify-self:start}
+  .bon-form button[disabled]{opacity:.6;cursor:wait}
+  .bon-dank{display:none;text-align:center;padding:1rem 0}
+  .bon-dank p{color:var(--inkt-zacht);margin-top:.8rem}
+  @media(max-width:540px){.bon-form{grid-template-columns:1fr}.bon-box{padding:2.2rem 1.4rem}}
 </style>
 </head>
 <body>
@@ -338,7 +357,7 @@
         <li>Je ontvanger reserveert zelf wanneer het past</li>
       </ul>
       <div class="acties">
-        <a class="btn" href="mailto:hairandglowstudio1@gmail.com?subject=Cadeaubon%20bestellen">Bestel een cadeaubon</a>
+        <a class="btn" href="#cadeaubon" id="bon-open">Bestel een cadeaubon</a>
         <a class="btn ghost" href="tel:+32489860384">Bel ons</a>
       </div>
     </div>
@@ -360,6 +379,84 @@
   <div>+32 489 86 03 84 · hairandglowstudio1@gmail.com · @hairandglowstudio</div>
   <div>© 2026 Hair &amp; Glow Studio</div>
 </footer>
+
+<!-- CADEAUBON FORMULIER (verstuurd via FormSubmit naar hairandglowstudio1@gmail.com) -->
+<div class="bon-modal" id="bon-modal" role="dialog" aria-modal="true" aria-labelledby="bon-titel">
+  <div class="bon-box">
+    <button class="bon-sluit" type="button" aria-label="Sluiten" data-sluit>&times;</button>
+    <div id="bon-stap-form">
+      <span class="label">Cadeaubon</span>
+      <h2 id="bon-titel">Vraag een cadeaubon aan</h2>
+      <p class="intro-txt">Vul de gegevens in. Wij nemen je aanvraag op en sturen de cadeaubon naar het e-mailadres dat je opgeeft.</p>
+      <form class="bon-form" id="bon-form" novalidate>
+        <div><label for="bon-van">Van</label><input id="bon-van" name="Van" required autocomplete="name"></div>
+        <div><label for="bon-voor">Voor</label><input id="bon-voor" name="Voor" required></div>
+        <div class="vol"><label for="bon-beh">Behandeling</label>
+          <select id="bon-beh" name="Behandeling">
+            <option value="">Geen, enkel een waarde</option>
+            <option>Headspa · 60 min · €75</option>
+            <option>Footspa · 45 min · €55</option>
+            <option>Voetreflexologie · 30 min · €45</option>
+            <option>Voetreflexologie · 60 min · €65</option>
+            <option>Ontspanningsmassage · 60 min · €70</option>
+            <option>Ontspanningsmassage · 90 min · €100</option>
+            <option>Hairplay · 20 min · €20</option>
+            <option>Botox for Hair · kort haar · €35</option>
+            <option>Botox for Hair · middellang haar · €45</option>
+            <option>Botox for Hair · lang haar · €55</option>
+            <option>Queen Treatment · 120 min · €135</option>
+          </select></div>
+        <div class="vol"><label for="bon-waarde">Waarde (€)</label><input id="bon-waarde" name="Waarde" type="number" min="1" step="1" inputmode="numeric" placeholder="bv. 50"></div>
+        <p class="hint vol">Kies een behandeling, vul een bedrag in, of allebei.</p>
+        <div class="vol"><label for="bon-mail">E-mailadres (hier sturen we de bon naartoe)</label><input id="bon-mail" name="email" type="email" required autocomplete="email"></div>
+        <p class="fout vol" id="bon-fout"></p>
+        <button class="btn vol" type="submit" id="bon-verstuur">Verstuur aanvraag</button>
+      </form>
+    </div>
+    <div class="bon-dank" id="bon-stap-dank">
+      <span class="label">Bedankt</span>
+      <h2>We hebben je aanvraag ontvangen</h2>
+      <p>We nemen je aanvraag voor een cadeaubon op en nemen snel contact met je op. Je krijgt ook een bevestiging per e-mail.</p>
+      <button class="btn ghost" type="button" data-sluit style="margin-top:1.6rem">Sluiten</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var modal=document.getElementById('bon-modal'), form=document.getElementById('bon-form'),
+      fout=document.getElementById('bon-fout'), knop=document.getElementById('bon-verstuur');
+  function open(e){ if(e) e.preventDefault(); document.getElementById('bon-stap-form').style.display='block'; document.getElementById('bon-stap-dank').style.display='none'; fout.style.display='none'; modal.classList.add('open'); document.getElementById('bon-van').focus(); }
+  function sluit(){ modal.classList.remove('open'); }
+  document.getElementById('bon-open').addEventListener('click', open);
+  modal.addEventListener('click', function(e){ if(e.target===modal || e.target.hasAttribute('data-sluit')) sluit(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') sluit(); });
+  function toonFout(t){ fout.textContent=t; fout.style.display='block'; }
+  form.addEventListener('submit', function(e){
+    e.preventDefault(); fout.style.display='none';
+    var van=form.Van.value.trim(), voor=form.Voor.value.trim(), beh=form.Behandeling.value,
+        waarde=form.Waarde.value.trim(), mail=form.email.value.trim();
+    if(!van || !voor) return toonFout('Vul in van wie en voor wie de cadeaubon is.');
+    if(!beh && !waarde) return toonFout('Kies een behandeling of vul een waarde in.');
+    if(!form.email.checkValidity() || !mail) return toonFout('Vul een geldig e-mailadres in.');
+    knop.disabled=true; knop.textContent='Bezig met versturen...';
+    fetch('https://formsubmit.co/ajax/hairandglowstudio1@gmail.com', {
+      method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify({
+        _subject:'Bonaanvraag', _template:'table', _replyto:mail,
+        _autoresponse:'Bedankt voor je aanvraag! We hebben je aanvraag voor een cadeaubon van Hair & Glow Studio goed ontvangen en nemen ze op. Je hoort snel van ons. Warme groet, Hair & Glow Studio',
+        Van:van, Voor:voor, Behandeling:beh || '-', Waarde: waarde ? '€ '+waarde : '-', email:mail
+      })
+    }).then(function(r){ return r.json(); }).then(function(d){
+      if(String(d.success)!=='true') throw new Error(d.message||'fout');
+      document.getElementById('bon-stap-form').style.display='none';
+      document.getElementById('bon-stap-dank').style.display='block';
+      form.reset();
+    }).catch(function(){
+      toonFout('Er ging iets mis bij het versturen. Probeer opnieuw, of mail ons op hairandglowstudio1@gmail.com.');
+    }).finally(function(){ knop.disabled=false; knop.textContent='Verstuur aanvraag'; });
+  });
+})();
+</script>
 
 </body>
 </html>
