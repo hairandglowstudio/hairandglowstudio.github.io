@@ -4,15 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hair &amp; Glow Studio</title>
-<meta name="description" content="Hair &amp; Glow Studio: headspa, footspa, massages en haarverzorging in een luxe, huiselijke setting. Boek online jouw moment van rust.">
+<meta name="description" content="Hair &amp; Glow Studio: headspa, massages en haarverzorging in een luxe, huiselijke setting. Boek online jouw moment van rust.">
 <meta name="theme-color" content="#F6EFEA">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hair &amp; Glow Studio">
-<meta property="og:description" content="Headspa, footspa, massages en haarverzorging in een luxe, huiselijke setting. Boek online jouw moment van rust.">
-<meta property="og:image" content="assets/og-image.png">
+<meta property="og:description" content="Headspa, massages en haarverzorging in een luxe, huiselijke setting. Boek online jouw moment van rust.">
+<meta property="og:url" content="https://hairandglowstudio.be/">
+<meta property="og:image" content="https://hairandglowstudio.be/assets/og-image.png">
+<link rel="canonical" href="https://hairandglowstudio.be/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Hair & Glow Studio","url":"https://hairandglowstudio.be/","image":"https://hairandglowstudio.be/assets/og-image.png","telephone":"+32489860384","email":"hairandglowstudio1@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Maasmechelen","addressCountry":"BE"},"sameAs":["https://www.instagram.com/hair.and.glow.studio/"]}
+</script>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -112,6 +117,15 @@
   .addon p{font-size:.92rem;opacity:.92;max-width:34rem;margin:0 auto}
   .addon .prijs{color:var(--goud-licht);letter-spacing:.14em;font-size:.85rem;margin-top:.8rem}
 
+  /* ACTIE */
+  .actie{background:var(--eucalyptus-diep);color:var(--parel);text-align:center;padding:2.6rem 6vw}
+  .actie .badge{display:inline-block;border:1px solid var(--goud-licht);color:var(--goud-licht);padding:.35rem 1.2rem;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;margin-bottom:.9rem}
+  .actie h2{font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:.4rem}
+  .actie h2 em{color:var(--goud-licht)}
+  .actie p{opacity:.9;margin-bottom:1.4rem;font-size:.95rem}
+  .actie .btn{background:var(--parel);color:var(--eucalyptus-diep)}
+  .actie .btn:hover{background:var(--goud-licht)}
+
   /* QUOTE */
   .quote{text-align:center}
   .quote p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(1.5rem,3vw,2.2rem);max-width:44rem;margin:0 auto;line-height:1.55;color:var(--mauve)}
@@ -152,6 +166,8 @@
   .cta .btn:hover{background:var(--goud-licht);color:var(--eucalyptus-diep)}
 
   footer{padding:3rem 6vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;font-size:.83rem;letter-spacing:.08em;color:var(--inkt-zacht)}
+  footer a{color:inherit;text-decoration:none;border-bottom:1px solid var(--blush)}
+  footer a:hover{color:var(--roze-diep)}
   footer .brand{display:flex;align-items:center;gap:.7rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;color:var(--inkt)}
 
   @media(max-width:840px){
@@ -214,6 +230,13 @@
   <a class="btn" href="https://hairandglowstudio.setmore.com" target="_blank" rel="noopener">Reserveer jouw moment</a>
 </header>
 
+<section class="actie" aria-label="Openingsactie">
+  <span class="badge">Openingsactie</span>
+  <h2>De 10 eerste klanten krijgen <em>€10 korting</em> op de headspa</h2>
+  <p>Headspa · 60 min · nu €75 in plaats van €85. Op = op.</p>
+  <a class="btn" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=991637b5-5a71-4a85-a1ff-a21e07cde7fc&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek je headspa</a>
+</section>
+
 <section class="intro" id="over">
   <div class="grid">
     <div class="visual">
@@ -249,18 +272,10 @@
           </ul>
         </div>
       </div>
-      <div class="prijs">60 min · €75<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=991637b5-5a71-4a85-a1ff-a21e07cde7fc&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
+      <div class="prijs">60 min · €85<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=991637b5-5a71-4a85-a1ff-a21e07cde7fc&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
       <div class="num">02</div>
-      <div>
-        <h3>Footspa</h3>
-        <p>Een warm voetenbad, een zachte scrub en een verzorgende massage. Pure verwennerij voor vermoeide voeten.</p>
-      </div>
-      <div class="prijs">45 min · €55<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=d85c9f6f-ac83-4f5d-bca3-c2b24d0b0d1b&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
-    </div>
-    <div class="row">
-      <div class="num">03</div>
       <div>
         <h3>Voetreflexologie</h3>
         <p>Via drukpunten op de voetzolen komt je hele lichaam tot rust. Een weldaad als je veel aan je hoofd hebt.</p>
@@ -268,7 +283,7 @@
       <div class="prijs">30 min · €45<br>60 min · €65<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=37f09d7f-ef58-4302-b9fc-be7d17fe1c9d&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
-      <div class="num">04</div>
+      <div class="num">03</div>
       <div>
         <h3>Ontspanningsmassage</h3>
         <p>Een rustige massage van nek, schouders en rug. Ideaal als je last hebt van spanning of gewoon toe bent aan ontspanning.</p>
@@ -276,7 +291,7 @@
       <div class="prijs">60 min · €70<br>90 min · €100<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=0c9f18f0-a0c2-4ef5-b3ca-39cbdd7f5215&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
-      <div class="num">05</div>
+      <div class="num">04</div>
       <div>
         <h3>Hairplay</h3>
         <p>Zacht spelen met je haar, borstelen en strelen. Simpel, maar zo ontspannend. Ook als extra toe te voegen aan je headspa.</p>
@@ -284,7 +299,7 @@
       <div class="prijs">20 min · €20<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=ce872409-2003-4ff8-86e2-484bb2067555&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row">
-      <div class="num">06</div>
+      <div class="num">05</div>
       <div>
         <h3>Botox for Hair</h3>
         <p>Een intensieve behandeling die beschadigd haar herstelt en voedt. Het resultaat is voller, gladder en glanzender haar.</p>
@@ -292,7 +307,7 @@
       <div class="prijs"><small>75 min</small>Kort haar · €35<br>Middellang · €45<br>Lang haar · €55<br><a class="boek" href="https://hairandglowstudio.setmore.com/book?step=time-slot&products=a8a25d14-8fe6-4370-affa-bd2880923c87&type=service&staff=0cac46d3-11a9-486e-bea4-74f9b9accbd0&staffSelected=true" target="_blank" rel="noopener">Boek</a></div>
     </div>
     <div class="row queen">
-      <div class="num">07</div>
+      <div class="num">06</div>
       <div>
         <span class="queen-badge">Van kop tot teen · gratis brushing</span>
         <h3>Queen Treatment</h3>
@@ -376,8 +391,8 @@
     <svg width="40" height="28" viewBox="0 0 100 70" fill="none" style="stroke:var(--goud)" stroke-width="2.07" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 8 C63 26 63 47 50 62 C37 47 37 26 50 8 Z"></path><path d="M50 62 C42 50 32 34 24 22 C40 24 50 40 50 62 Z"></path><path d="M50 62 C58 50 68 34 76 22 C60 24 50 40 50 62 Z"></path><path d="M50 62 C36 61 18 51 8 38 C26 35 42 46 50 62 Z"></path><path d="M50 62 C64 61 82 51 92 38 C74 35 58 46 50 62 Z"></path><path d="M28 67 Q50 72 72 67"></path></svg>
     Hair &amp; Glow Studio
   </div>
-  <div>+32 489 86 03 84 · hairandglowstudio1@gmail.com · @hairandglowstudio</div>
-  <div>© 2026 Hair &amp; Glow Studio</div>
+  <div>Maasmechelen · enkel op afspraak<br><a href="tel:+32489860384">+32 489 86 03 84</a> · <a href="mailto:hairandglowstudio1@gmail.com">hairandglowstudio1@gmail.com</a> · <a href="https://www.instagram.com/hair.and.glow.studio/" target="_blank" rel="noopener">@hair.and.glow.studio</a></div>
+  <div>© 2026 Hair &amp; Glow Studio · <a href="privacy.html">Privacy</a></div>
 </footer>
 
 <!-- CADEAUBON FORMULIER (verstuurd via FormSubmit naar hairandglowstudio1@gmail.com) -->
@@ -394,8 +409,7 @@
         <div class="vol"><label for="bon-beh">Behandeling</label>
           <select id="bon-beh" name="Behandeling">
             <option value="">Geen, enkel een waarde</option>
-            <option>Headspa · 60 min · €75</option>
-            <option>Footspa · 45 min · €55</option>
+            <option>Headspa · 60 min · €85</option>
             <option>Voetreflexologie · 30 min · €45</option>
             <option>Voetreflexologie · 60 min · €65</option>
             <option>Ontspanningsmassage · 60 min · €70</option>
@@ -409,6 +423,7 @@
         <div class="vol"><label for="bon-waarde">Waarde (€)</label><input id="bon-waarde" name="Waarde" type="number" min="1" step="1" inputmode="numeric" placeholder="bv. 50"></div>
         <p class="hint vol">Kies een behandeling, vul een bedrag in, of allebei.</p>
         <div class="vol"><label for="bon-mail">E-mailadres (hier sturen we de bon naartoe)</label><input id="bon-mail" name="email" type="email" required autocomplete="email"></div>
+        <p class="hint vol">We gebruiken je gegevens enkel om je cadeaubon te verwerken. Lees onze <a href="privacy.html" target="_blank" style="color:var(--roze-diep)">privacyverklaring</a>.</p>
         <p class="fout vol" id="bon-fout"></p>
         <button class="btn vol" type="submit" id="bon-verstuur">Verstuur aanvraag</button>
       </form>
